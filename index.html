@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Planta Baixa - Escritório TechCorp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="cabecalho">
+    <h1>Planta Baixa Interativa — Escritório TechCorp</h1>
+    <p>Clique em qualquer cômodo da planta para ver seus detalhes e equipamentos.</p>
+  </header>
+
+  <main class="container">
+    <!-- Caixa que guarda a imagem e as áreas clicáveis -->
+    <div class="planta">
+      <img src="planta.jpg" width="600" height="400" alt="Planta baixa do escritório">
+
+      <!-- Áreas clicáveis sobre cada cômodo -->
+      <a class="comodo recepcao" href="#recepcao" title="Ver Recepção">Recepção</a>
+      <a class="comodo escritorio" href="#escritorio" title="Ver Escritório">Escritório</a>
+      <a class="comodo reunioes" href="#reunioes" title="Ver Sala de Reuniões">Sala de Reuniões</a>
+      <a class="comodo copa" href="#copa" title="Ver Copa">Copa</a>
+      <a class="comodo banheiro" href="#banheiro" title="Ver Banheiro">Banheiro</a>
+    </div>
+
+    <!-- Painel onde aparecem as informações do cômodo clicado -->
+    <section class="painel-info">
+      
+      <div class="info" id="recepcao">
+        <h2>🏢 Recepção</h2>
+        <p>Área de boas-vindas para clientes, visitantes e triagem inicial.</p>
+        <h3>Itens presentes no ambiente:</h3>
+        <ul>
+          <li><strong>Móveis:</strong> Balcão de atendimento, sofá de espera e cadeira</li>
+          <li><strong>Acesso:</strong> Porta de entrada principal</li>
+        </ul>
+      </div>
+
+      <div class="info" id="escritorio">
+        <h2>💻 Escritório Principal</h2>
+        <p>Espaço operacional onde a equipe desenvolve os projetos diários.</p>
+        <h3>Itens presentes no ambiente:</h3>
+        <ul>
+          <li><strong>Móveis:</strong> 4 mesas de trabalho, 4 cadeiras ergonômicas e armário de arquivos</li>
+          <li><strong>Eletrônicos:</strong> 4 computadores completos e impressora multifuncional</li>
+          <li><strong>Acesso:</strong> Porta interna</li>
+        </ul>
+      </div>
+
+      <div class="info" id="reunioes">
+        <h2>📊 Sala de Reuniões</h2>
+        <p>Ambiente reservado para alinhamentos de equipe, apresentações e videochamadas.</p>
+        <h3>Itens presentes no ambiente:</h3>
+        <ul>
+          <li><strong>Móveis:</strong> Mesa de reunião ampla e 6 cadeiras</li>
+          <li><strong>Eletrônicos:</strong> TV para apresentações</li>
+          <li><strong>Acesso:</strong> Porta interna</li>
+        </ul>
+      </div>
+
+      <div class="info" id="copa">
+        <h2>☕ Copa</h2>
+        <p>Espaço de descanso e refeições rápidas dos colaboradores.</p>
+        <h3>Itens presentes no ambiente:</h3>
+        <ul>
+          <li><strong>Móveis:</strong> Mesa de refeições</li>
+          <li><strong>Eletrodomésticos:</strong> Geladeira e micro-ondas</li>
+          <li><strong>Hidráulica:</strong> Pia</li>
+          <li><strong>Acesso:</strong> Porta interna</li>
+        </ul>
+      </div>
+
+      <div class="info" id="banheiro">
+        <h2>🚻 Banheiro</h2>
+        <p>Sanitário de uso comum da equipe e visitantes.</p>
+        <h3>Itens presentes no ambiente:</h3>
+        <ul>
+          <li><strong>Hidráulica:</strong> Vaso sanitário e pia</li>
+          <li><strong>Acesso:</strong> Porta interna</li>
+        </ul>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Atividade de Design e Desenvolvimento Web — Planta Baixa Interativa</p>
+  </footer>
+
+</body>
+</html>
